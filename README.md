@@ -20,8 +20,10 @@ A fast, private, offline-first bookmark manager for Android.
   <a href="https://rookieenough.github.io/Orion-Data/redirect.html?id=shelf"><img src="https://img.shields.io/badge/Get%20it%20on-Orion%20Store-8B5CF6?style=plastic&logo=android&logoColor=white" alt="Get it on Orion Store"></a>
 </p>
 
-<p>
-  <a href="https://alternativeto.net/software/shelf-by-iambhvsh/about/?utm_source=badge&utm_medium=referral"><img src="https://alternativeto.net/static/badges/badge-wide-color.svg" alt="Shelf | AlternativeTo"></a>
+<p align="center">
+  <a href="https://alternativeto.net/software/shelf-by-iambhvsh/about/?utm_source=badge&amp;utm_medium=referral" target="_blank"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="Shelf | AlternativeTo" width="167" height="54"></a>
+  &nbsp;
+  <a href="https://www.producthunt.com/products/shelf-17?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-shelf-21" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1327406&amp;theme=dark"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1327406&amp;theme=light" alt="Shelf - Offline-first, private bookmark manager for Android | Product Hunt" width="250" height="54"></picture></a>
 </p>
 
 [Website](https://shelf.iambhvsh.in) · [Changelog](https://github.com/iambhvsh/shelf/releases) · [Report a bug](https://github.com/iambhvsh/shelf/issues)
